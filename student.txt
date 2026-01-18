@@ -1,0 +1,8 @@
+Name		Age	Phone Number
+----------  --------  ----------------
+
+Alamin		22	897865657
+Rakib		21	724287807
+Prince		23	174623062
+Rock		20	687786646
+Prince Rock	21	833566935
